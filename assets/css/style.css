@@ -553,7 +553,7 @@ svg { width: 1em; height: 1em; flex-shrink: 0; }
 
 .project--featured .project__title { font-size: clamp(1.8rem, 1.3rem + 2vw, 2.8rem); }
 .project--featured .project__desc { font-size: 1rem; }
-.project--featured.project--lumivex .project__media img { position: absolute; inset: 0; object-fit: contain; object-position: center; filter: none; transform: none; }
+.project--featured.project--lumivex .project__media img { position: absolute; inset: 0; object-fit: cover; object-position: center; filter: none; transform: none; }
 .project--featured.project--lumivex .project__media::after { display: none; }
 .project--lumivex .project__body { min-width: 0; }
 @media (min-width: 1024px) {
