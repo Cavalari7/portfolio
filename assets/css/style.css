@@ -743,6 +743,12 @@ svg { width: 1em; height: 1em; flex-shrink: 0; }
   .project--featured .project__body { padding: 2.8rem; }
 }
 
+/* Let the uploaded covers define their own frame, never the text height. */
+.project.project--updated-cover .project__inner { flex-direction: column; }
+.project.project--updated-cover .project__media { flex: none; width: 100%; height: auto; min-height: 0; aspect-ratio: auto; }
+.project.project--updated-cover .project__media img { display: block; position: static; width: 100%; height: auto; object-fit: contain; object-position: center; filter: none; transform: none; }
+.project.project--updated-cover .project__shine { display: none; }
+
 @media (min-width: 1600px) {
   :root { --container: 1400px; }
   .hero__title { font-size: 10.5rem; }
